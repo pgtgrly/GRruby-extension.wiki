@@ -1,0 +1,2 @@
+Welcome to the GRruby-extension wiki!
+GRruby-extension is a prototype for a Ruby Plotting Library built upon [GR Framework](https://gr-framework.org/) for Google Summer of Code 2018. It will be further developed as SciRuby's RubyPlot as per the schedule [here]().
