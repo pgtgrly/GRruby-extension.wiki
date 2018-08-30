@@ -21,12 +21,12 @@ ImageMagick and AGG are Raster based Graphics Library. [Cairo](https://cairograp
 Cairo already has a [Ruby Wrapper](https://github.com/rcairo/rcairo).
 The project would require the following:
 * Understanding the Working of Cairo and its Ruby Wrapper.
-* Modelling and creating a generalised backend renderer sublayer for vector Graphics Libray
+* Modelling and creating a generalized backend renderer sublayer for vector Graphics Libray
 * Implementing it in Cairo
 
 ### 4. Creating a more robust testing parameter:
 Since the Library creates images. It is tested by testing the RMS loss between the produced image and a reference image for every test. This has been brilliantly implemented in Ruby arrays by @ArafatK [here](https://github.com/pgtgrly/GRruby-extension/blob/99651ca65e9689eb3241b83fec67a82a8bcd9a1f/spec/spec_helper.rb#L9). 
 
-However, computation over Ruby Array is painfully slow and does not allow development utilities such as autotest to be utilised fully. 
+However, computation over Ruby Array is painfully slow and does not allow development utilities such as autotest to be utilized fully. 
 One idea is to load images into  Nmatrix Arrays or XND Arrays and performing computation on the very same.
 This can later be used to create an image processing library for Ruby.
